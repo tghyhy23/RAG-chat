@@ -1,14 +1,9 @@
-RAG-chat: Fullstack AI Integration
+*RAG-chat: Fullstack AI Integration*
 A small end-to-end RAG (Retrieval-Augmented Generation) demo:
-
 - Upload documents (PDF, CSV, TXT, etc.)
-
 - Extract and chunk the text
-
 - Create embeddings and store them in Pinecone
-
 - Semantic search over all extracted text
-
 - Chat with a selected document using Groq LLM
 
 Front-end is a single-page React app (Bootstrap UI).
