@@ -54,32 +54,30 @@ A small end-to-end **RAG (Retrieval-Augmented Generation)** demo:
   - Sends them as context to the LLM for grounded answers
 
 
-🔐Environment Variables (Backend)
+## 🔐 Environment Variables (Backend)
 
-Create server/.env:
+- Create server/.env:
 
-PINECONE_API_KEY=your_pinecone_api_key
-PINECONE_INDEX_NAME=your_pinecone_index_name
-PINECONE_REGION=your_pinecone_region
+- PINECONE_API_KEY=your_pinecone_api_key
+- PINECONE_INDEX_NAME=your_pinecone_index_name
+- PINECONE_REGION=your_pinecone_region
 
-HF(huggingface_API)= your_huggingface_api_key
-GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=your_groq_model
+- HF(huggingface_API)= your_huggingface_api_key
+- GROQ_API_KEY=your_groq_api_key
+- GROQ_MODEL=your_groq_model
 
-PORT=3000
+- PORT=3000
 
-🚀 Getting Started
-1. Clone the repo
-git clone https://github.com/tghyhy23/RAG-chat.git
-cd RAG-chat
-2. Backend setup (server/)
-cd server
-npm install
-Create .env (see section above), then:
-npm start
-3. Frontend setup (client/)
-cd ../client
-npm install
-npm run dev
-Vite / React dev server usually runs at:
-http://localhost:5173
+## 🚀 Getting Started
+- **1. Clone the repo**
+- git clone https://github.com/tghyhy23/RAG-chat.git
+- cd RAG-chat
+- **2. Backend setup (server/)**
+- cd server
+- npm install
+- Create .env (see section above), then:
+- npm start
+- **3. Frontend setup (client/)**
+- cd ../client
+- npm install
+- npm run dev
