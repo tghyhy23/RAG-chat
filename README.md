@@ -1,30 +1,60 @@
-*RAG-chat: Fullstack AI Integration*
-A small end-to-end RAG (Retrieval-Augmented Generation) demo:
-- Upload documents (PDF, CSV, TXT, etc.)
+# RAG-chat: Fullstack AI Integration
+
+A small end-to-end **RAG (Retrieval-Augmented Generation)** demo:
+
+- Upload documents (**PDF, CSV, TXT, etc.**)
 - Extract and chunk the text
-- Create embeddings and store them in Pinecone
+- Create embeddings and store them in **Pinecone**
 - Semantic search over all extracted text
-- Chat with a selected document using Groq LLM
+- Chat with a selected document using **Groq LLM**
 
-Front-end is a single-page React app (Bootstrap UI).
-Back-end is Node.js + Express.
+**Tech stack:**
 
-
-✨ Features
-
-- Upload a document (one file at a time)
-- Text extraction:
-- PDF via pdf-parse
-- CSV via csv-parse
-- Plain/text files directly
-- Chunking + Embedding (see src/services/embedding.service.js)
-- Vector storage in Pinecone
-- Global semantic search across all uploaded documents (before selecting any)
-- View extraction of the selected document
-- Q&A with the selected doc using Groq
+- Frontend: **React (Vite) + Bootstrap** (single-page app)
+- Backend: **Node.js + Express**
+- Vector DB: **Pinecone**
+- LLM / Embedding: **Groq + HuggingFace (optional)**
 
 
-🔐 Environment Variables (Backend)
+---
+
+## ✨ Features
+
+- **Upload a document**
+  - One file at a time
+  - Supported types: `pdf`, `csv`, `txt` (extendable)
+
+- **Text extraction**
+  - PDF via `pdf-parse`
+  - CSV via `csv-parse`
+  - Plain text files directly
+
+- **Chunking + Embedding**
+  - Implemented in  
+    `server/src/services/embedding.service.js`
+  - Chunks are embedded and stored as vectors
+
+- **Vector storage in Pinecone**
+  - Each chunk is saved with metadata:
+    - document ID
+    - chunk index
+    - raw text
+
+- **Global semantic search**
+  - Search **across all uploaded documents**
+  - Works even **before selecting a specific document**
+
+- **View extraction**
+  - Select a document in the UI
+  - View its extracted & chunked text
+
+- **Q&A with a selected document**
+  - Uses **Groq LLM**
+  - Retrieves top-k relevant chunks from Pinecone
+  - Sends them as context to the LLM for grounded answers
+
+
+🔐Environment Variables (Backend)
 
 Create server/.env:
 
